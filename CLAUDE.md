@@ -98,7 +98,7 @@ awesome-claude-skills/
 ## Key Files
 
 | File | Purpose |
-|------|--------|
+|------|-------|
 | `README.md` | The primary public deliverable. A 500-line awesome-list organized into categories. Managed by CI; **only this file changes in community contribution PRs**. |
 | `.github/workflows/label-ready-skill.yml` | CI validation: ensures only `README.md` changed, new bullets link to external https URLs (not `composio.dev`/`anthropic.com`), no crypto/web3 keywords, alphabetical order within category, correct bullet format. Applies `ready-to-merge` label on success. |
 | `CONTRIBUTING.md` | Contribution guide covering skill structure, SKILL.md template, category list, PR process. |
